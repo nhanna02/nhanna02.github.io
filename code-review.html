@@ -1,0 +1,386 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CS 499 Code Review</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background-color: #f4f6f9;
+        }
+
+        header {
+            background-color: #17365d;
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        main {
+            max-width: 950px;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #17365d;
+            border-bottom: 2px solid #dce5ef;
+            padding-bottom: 8px;
+            margin-top: 35px;
+        }
+
+        h3 {
+            color: #28527a;
+        }
+
+        a {
+            color: #174f86;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>CS 499 Code Review</h1>
+    <p>Computer Science ePortfolio</p>
+</header>
+
+<main>
+
+<a class="back-link" href="index.html">Back to Home</a>
+
+<h2>Introduction</h2>
+
+<p>
+This code review examines three projects completed during my Computer Science
+program at Southern New Hampshire University. The projects demonstrate my
+development in software design and engineering, algorithms and data structures,
+and database management.
+</p>
+
+<p>
+The purpose of this review is to evaluate the original projects, identify
+strengths and areas for improvement, and explain how the enhancements
+demonstrate my growth as a computer science student. Each category addresses
+technical decisions, potential improvements, and relevant computer science
+course outcomes.
+</p>
+
+<h2>Category One: Software Engineering and Design</h2>
+
+<h3>Original Project: Travlr Getaways</h3>
+
+<p>
+The Travlr Getaways application was developed as part of CS 465. It uses the
+MEAN stack, which includes MongoDB, Express, Angular, and Node.js. The
+application provides functionality for displaying travel information and
+managing trip records through an administrative interface.
+</p>
+
+<p>
+The original application demonstrated how separate technologies can work
+together to create a full-stack web application. It included frontend
+components, backend routes, database communication, and administrative
+functionality.
+</p>
+
+<h3>Strengths and Areas for Improvement</h3>
+
+<p>
+One strength of the original application was its use of a modern JavaScript
+technology stack. The separation between the frontend and backend also
+provided a foundation for organizing application responsibilities.
+</p>
+
+<p>
+However, several areas could be improved. Input validation needed to be more
+consistent, error handling could provide clearer responses, and backend
+functionality could be organized more effectively. Security also required
+attention, particularly around authentication and access to administrative
+functions.
+</p>
+
+<h3>Planned and Implemented Enhancements</h3>
+
+<p>
+The enhanced version focused on improving code organization, validation,
+error handling, and security. Backend operations were organized into more
+clearly defined controller functions. Reusable validation logic was added
+to check required trip information, dates, field lengths, and image URL
+protocols.
+</p>
+
+<p>
+Trip codes were normalized to improve consistency. Additional handling
+was introduced for missing records, duplicate trip codes, and invalid
+database operations. Authentication checks were strengthened to verify
+signed and unexpired tokens and confirm administrator authorization before
+allowing administrative trip changes.
+</p>
+
+<p>
+The application also received improvements to its request configuration,
+including restricting cross-origin access to the configured administrative
+application and limiting JSON request sizes.
+</p>
+
+<h3>Testing and Reflection</h3>
+
+<p>
+Syntax checks and focused tests were completed for validation, trip code
+normalization, token verification, administrator authorization, and
+rejection of modified tokens. Additional database-backed and browser testing
+is still necessary to evaluate the complete application in its local
+environment.
+</p>
+
+<p>
+This enhancement strengthened my understanding of full-stack development,
+software organization, input validation, and application security. It also
+demonstrated the importance of testing individual components before
+evaluating an entire application.
+</p>
+
+<p>
+Relevant course outcomes include CS-499-02, CS-499-04, and CS-499-05.
+</p>
+
+<h2>Category Two: Algorithms and Data Structures</h2>
+
+<h3>Original Project: Course Data Management System</h3>
+
+<p>
+The Course Data Management System was developed as part of CS 300 using
+C++. The program manages course information and provides functionality
+for loading, storing, searching, and displaying course records.
+</p>
+
+<p>
+The original project demonstrated the use of data structures to organize
+information and support common operations. The program also provided
+experience working with external course data files and retrieving
+information based on course identifiers.
+</p>
+
+<h3>Strengths and Areas for Improvement</h3>
+
+<p>
+A strength of the original application was its use of data structures
+to manage course information. The project demonstrated how different
+structures, including vectors, hash tables, and binary search trees,
+can support different data management requirements.
+</p>
+
+<p>
+Areas for improvement included stronger input validation, more consistent
+file handling, clearer error messages, and improved organization of
+individual operations. Additional consideration was also needed for
+search efficiency and handling invalid or incomplete course information.
+</p>
+
+<h3>Planned and Implemented Enhancements</h3>
+
+<p>
+The enhanced project focused on improving the reliability and organization
+of course data management. Input validation and file handling were
+strengthened to reduce the possibility of invalid information entering
+the application.
+</p>
+
+<p>
+Additional attention was given to duplicate course identifiers,
+course searching, and prerequisite validation. These improvements
+help the program identify inconsistent information and provide more
+reliable results when processing course records.
+</p>
+
+<p>
+The enhancement also reinforced the importance of selecting appropriate
+data structures based on the operations an application needs to perform.
+Different structures have different advantages in terms of searching,
+insertion, organization, and overall efficiency.
+</p>
+
+<h3>Testing and Reflection</h3>
+
+<p>
+The project helped strengthen my understanding of algorithmic thinking
+and the relationship between data structures and application performance.
+It also demonstrated why programs need to account for missing files,
+invalid input, duplicate information, and unexpected data.
+</p>
+
+<p>
+Through this enhancement, I gained additional experience evaluating
+technical trade-offs and improving the reliability of a C++ application.
+</p>
+
+<p>
+Relevant course outcomes include CS-499-02 and CS-499-03.
+</p>
+
+<h2>Category Three: Databases</h2>
+
+<h3>Original Project: MongoDB Database Implementation</h3>
+
+<p>
+The database component of the Travlr Getaways application uses MongoDB
+to store and retrieve application information. MongoDB uses a
+document-oriented structure, allowing the application to manage travel
+records and communicate with the database through its backend.
+</p>
+
+<p>
+This project demonstrated how database functionality supports a larger
+application. The backend communicates with MongoDB to retrieve records,
+manage information, and support application features.
+</p>
+
+<h3>Strengths and Areas for Improvement</h3>
+
+<p>
+One strength of the original database implementation was its integration
+with the application's backend. MongoDB provided a flexible way to store
+trip information and support the application's data requirements.
+</p>
+
+<p>
+Several improvements were identified. These included stronger data
+validation, more consistent handling of database errors, improved query
+efficiency, and additional attention to database security. Indexing
+and testing were also important considerations as the application
+continued to develop.
+</p>
+
+<h3>Planned and Implemented Enhancements</h3>
+
+<p>
+The enhanced database implementation focused on improving data
+consistency, validation, and reliability. Additional validation was
+introduced to help ensure that records contain appropriate information
+before being stored or processed.
+</p>
+
+<p>
+Other improvements included more consistent handling of timestamps,
+database indexing, search functionality, date-range filtering, and
+pagination. Search parameters were also validated to reduce the risk
+of invalid requests reaching database operations.
+</p>
+
+<p>
+Database error handling was improved so that unexpected issues could
+be handled more consistently. Automated tests were also used to evaluate
+important database-related functionality.
+</p>
+
+<h3>Testing and Reflection</h3>
+
+<p>
+This enhancement improved my understanding of database design,
+document-oriented data storage, query performance, and data validation.
+It also reinforced the importance of protecting application data and
+handling database operations reliably.
+</p>
+
+<p>
+Working with MongoDB as part of a full-stack application demonstrated
+how database decisions affect the performance, security, and reliability
+of an entire software system.
+</p>
+
+<p>
+Relevant course outcomes include CS-499-02, CS-499-04, and CS-499-05.
+</p>
+
+<h2>Overall Course Outcome Alignment</h2>
+
+<h3>CS-499-01: Collaborative Environments</h3>
+<p>
+The projects strengthened my understanding of how software development
+fits into larger organizational and collaborative environments.
+Organizing application components and improving documentation support
+more effective development and maintenance.
+</p>
+
+<h3>CS-499-02: Professional Communication</h3>
+<p>
+The project narratives, documentation, and code review demonstrate
+my ability to communicate technical decisions, explain improvements,
+and present software development work in a professional manner.
+</p>
+
+<h3>CS-499-03: Algorithmic Principles</h3>
+<p>
+The Course Data Management System demonstrates my ability to evaluate
+data structures, consider algorithmic efficiency, and make technical
+decisions based on application requirements.
+</p>
+
+<h3>CS-499-04: Technical Tools and Practices</h3>
+<p>
+The projects demonstrate experience with C++, JavaScript, Angular,
+Node.js, Express, MongoDB, and software testing practices. Enhancements
+show how these tools can be applied to improve application functionality
+and reliability.
+</p>
+
+<h3>CS-499-05: Security Mindset</h3>
+<p>
+The software and database enhancements address validation, authentication,
+authorization, error handling, and protection of application data.
+These improvements demonstrate the importance of considering security
+throughout the software development process.
+</p>
+
+<h2>Conclusion</h2>
+
+<p>
+Completing these enhancements allowed me to apply concepts from across
+the Computer Science program to practical software development projects.
+Each artifact provided an opportunity to evaluate existing functionality,
+identify weaknesses, and implement improvements.
+</p>
+
+<p>
+Together, the projects demonstrate my development in software engineering,
+algorithms and data structures, database management, professional
+communication, and secure development practices. The experience has
+helped prepare me to apply computer science concepts to real-world
+technology challenges.
+</p>
+
+</main>
+
+<footer>
+    <p>CS 499 Computer Science ePortfolio</p>
+</footer>
+
+</body>
+</html>
