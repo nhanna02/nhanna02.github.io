@@ -54,9 +54,6 @@ Overall, this project helped me develop a stronger understanding of maintainable
 
 The original and enhanced source code will be provided here for review.
 
-- Original Travlr Getaways project
-- Enhanced Travlr Getaways project
+- [Download Original Travlr Getaways Project](artifacts/software-design/travlr.zip)
+- [Download Enhanced Travlr Getaways Project](artifacts/software-design/enhanced_travlr.zip)
 
-## AI Use Acknowledgment
-
-I used ChatGPT to help organize and edit this narrative and to assist with reviewing and documenting the code enhancements. I reviewed the resulting work and am responsible for the submitted artifact and the accuracy of the descriptions.
