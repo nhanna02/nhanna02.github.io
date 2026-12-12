@@ -45,5 +45,8 @@ Overall, this enhancement strengthened my ability to evaluate different approach
 
 ## Project Files
 
-The original and enhanced source code will be provided here for review.
+## Project Files
+
+- [Download Original Course Data Management System](artifacts/algorithms/course-data-management-original.zip)
+- [Download Enhanced Course Data Management System](artifacts/algorithms/course-data-management-enhanced.zip)
 
